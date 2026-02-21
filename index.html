@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharatis Motor Driving School | Pune's Top-Rated Training – Dhayari & Kolhewadi</title>
+  <meta name="description" content="Bharatis Motor Driving School – 5-Star rated driving classes in Dhayari, Kolhewadi, Pune. Specialized Ghat/Hill driving, RTO license support, Maruti Suzuki dual-control fleet." />
+  <meta name="keywords" content="Driving School Kolhewadi, Motor Training Dhayari, Best Driving Instructor Pune, RTO License Consultant Pune, Ghat Driving Pune" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness","EducationalOrganization"],
+    "name": "Bharatis Motor Driving School",
+    "description": "Top-rated driving school in Kolhewadi, Dhayari, Pune offering car training, Ghat sessions, and RTO license support.",
+    "address": {"@type":"PostalAddress","streetAddress":"Kolhewadi","addressLocality":"Dhayari","addressRegion":"Pune","addressCountry":"IN"},
+    "telephone": "+91-XXXXXXXXXX",
+    "aggregateRating": {"@type":"AggregateRating","ratingValue":"5","reviewCount":"250"}
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red: #E31E24;
+      --red-dark: #b91519;
+      --black: #1A1A1B;
+      --yellow: #FFD700;
+      --bg: #F8F9FA;
+      --white: #FFFFFF;
+      --gray: #6B7280;
+      --light-gray: #E5E7EB;
+      --card-bg: #FFFFFF;
+      --font-head: 'Montserrat', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--black);
+      overflow-x: hidden;
+    }
+
+    /* ─── NAVBAR ─── */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%;
+      height: 70px;
+      background: transparent;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+    .navbar.scrolled {
+      background: var(--black);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo-icon {
+      width: 40px; height: 40px;
+      background: var(--red);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head);
+      font-weight: 900; font-size: 18px; color: var(--white);
+    }
+    .nav-logo-text { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: var(--white); line-height: 1.1; }
+    .nav-logo-sub { font-size: 10px; font-weight: 400; color: rgba(255,255,255,0.6); letter-spacing: 1px; }
+
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a {
+      text-decoration: none; color: rgba(255,255,255,0.85);
+      font-family: var(--font-head); font-weight: 600; font-size: 13px;
+      letter-spacing: 0.5px; text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--yellow); }
+
+    .nav-cta {
+      background: var(--red); color: var(--white) !important;
+      padding: 10px 20px; border-radius: 6px;
+      font-family: var(--font-head) !important;
+      transition: background 0.2s, transform 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--red-dark) !important; transform: translateY(-1px); }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+      padding: 8px; background: none; border: none;
+    }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); transition: all 0.3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none; position: fixed; top: 70px; left: 0; right: 0;
+      background: var(--black); padding: 24px 5%;
+      flex-direction: column; gap: 20px; z-index: 999;
+      border-top: 2px solid var(--red);
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      text-decoration: none; color: var(--white);
+      font-family: var(--font-head); font-weight: 600; font-size: 15px;
+      letter-spacing: 0.5px; text-transform: uppercase;
+      padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-cta-btn {
+      background: var(--red); color: var(--white) !important;
+      text-align: center; padding: 14px; border-radius: 8px;
+      font-size: 16px !important; margin-top: 8px;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--black) 0%, #2d2d2e 60%, #1a1a1b 100%);
+      display: flex; align-items: center;
+      padding: 0 5%;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23E31E24' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    /* Road stripe decoration */
+    .hero-road-stripe {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 6px;
+      background: repeating-linear-gradient(90deg, var(--yellow) 0, var(--yellow) 40px, transparent 40px, transparent 80px);
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+      align-items: center; width: 100%; max-width: 1200px; margin: 0 auto;
+      padding-top: 70px;
+    }
+    .hero-left { animation: slideUp 0.8s ease forwards; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.3);
+      color: var(--yellow); padding: 6px 14px; border-radius: 100px;
+      font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero-badge::before { content: '★'; font-size: 14px; }
+    .hero h1 {
+      font-family: var(--font-head); font-weight: 900;
+      font-size: clamp(32px, 4.5vw, 56px);
+      color: var(--white); line-height: 1.1; margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--red); }
+    .hero-sub {
+      font-size: clamp(15px, 1.5vw, 17px); color: rgba(255,255,255,0.7);
+      line-height: 1.7; margin-bottom: 36px; max-width: 480px;
+    }
+    .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--red); color: var(--white);
+      padding: 16px 28px; border-radius: 8px;
+      font-family: var(--font-head); font-weight: 700; font-size: 15px;
+      text-decoration: none; min-height: 52px;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+      border: none; cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--red-dark); transform: translateX(4px); box-shadow: 0 8px 24px rgba(227,30,36,0.4); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: transparent; color: var(--white);
+      padding: 16px 28px; border-radius: 8px;
+      font-family: var(--font-head); font-weight: 700; font-size: 15px;
+      text-decoration: none; min-height: 52px;
+      border: 2px solid rgba(255,255,255,0.3);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--yellow); color: var(--yellow); }
+
+    .hero-stats {
+      display: flex; gap: 32px; margin-top: 48px;
+      padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .stat-item { text-align: left; }
+    .stat-num {
+      font-family: var(--font-head); font-weight: 900;
+      font-size: clamp(24px, 3vw, 36px); color: var(--white); display: block;
+    }
+    .stat-num span { color: var(--red); }
+    .stat-label { font-size: 12px; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 1px; }
+
+    .hero-right {
+      position: relative; animation: slideUp 0.8s 0.2s ease both;
+    }
+    .hero-image-card {
+      background: linear-gradient(135deg, #2a2a2b, #333334);
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .hero-image-placeholder {
+      width: 100%; height: 100%;
+      background: linear-gradient(135deg, #1e1e1f 0%, #2d2d2e 50%, #1a1a1b 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 16px;
+    }
+    .hero-car-icon { font-size: 80px; }
+    .hero-image-label {
+      font-family: var(--font-head); font-weight: 700; color: rgba(255,255,255,0.4);
+      font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    }
+    /* Red diagonal accent on hero card */
+    .hero-image-card::before {
+      content: ''; position: absolute; top: 0; right: 0;
+      width: 80px; height: 80px;
+      background: var(--red);
+      clip-path: polygon(100% 0, 0 0, 100% 100%);
+    }
+    /* L-board badge */
+    .hero-l-badge {
+      position: absolute; bottom: 20px; right: 20px;
+      background: var(--yellow); color: var(--black);
+      font-family: var(--font-head); font-weight: 900; font-size: 28px;
+      width: 56px; height: 56px; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(255,215,0,0.4);
+    }
+    .hero-review-badge {
+      position: absolute; top: 20px; left: 20px;
+      background: var(--white); border-radius: 10px;
+      padding: 10px 16px;
+      display: flex; align-items: center; gap: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .review-stars { color: var(--yellow); font-size: 14px; }
+    .review-text { font-size: 12px; font-weight: 600; color: var(--black); line-height: 1.2; }
+    .review-count { font-size: 10px; color: var(--gray); }
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar {
+      background: var(--red);
+      padding: 20px 5%;
+    }
+    .trust-bar-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-around;
+      flex-wrap: wrap; gap: 20px;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 12px;
+      color: var(--white);
+    }
+    .trust-icon { font-size: 22px; }
+    .trust-text { font-family: var(--font-head); font-weight: 700; font-size: 14px; }
+    .trust-sub { font-size: 11px; opacity: 0.8; }
+    .trust-divider { width: 1px; height: 36px; background: rgba(255,255,255,0.3); }
+
+    /* ─── SECTION BASE ─── */
+    section { padding: 88px 5%; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--red); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .section-tag::before { content: ''; display: block; width: 20px; height: 2px; background: var(--red); }
+    .section-title {
+      font-family: var(--font-head); font-weight: 900;
+      font-size: clamp(26px, 3.5vw, 42px);
+      color: var(--black); line-height: 1.15; margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 16px; color: var(--gray); line-height: 1.7; max-width: 560px;
+    }
+    .section-header { margin-bottom: 56px; }
+
+    /* Road divider */
+    .road-divider {
+      height: 20px; overflow: hidden;
+      background: var(--black);
+      position: relative;
+    }
+    .road-divider::after {
+      content: '';
+      position: absolute; top: 50%; left: 0; right: 0;
+      height: 3px; margin-top: -1.5px;
+      background: repeating-linear-gradient(90deg, var(--yellow) 0, var(--yellow) 30px, transparent 30px, transparent 60px);
+    }
+
+    /* ─── SERVICES (BENTO) ─── */
+    .services { background: var(--bg); }
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .bento-card {
+      background: var(--white); border-radius: 16px;
+      padding: 36px 28px;
+      border: 1px solid var(--light-gray);
+      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+      position: relative; overflow: hidden;
+    }
+    .bento-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 100%; height: 4px;
+      background: var(--light-gray);
+      transition: background 0.3s;
+    }
+    .bento-card:hover { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(0,0,0,0.12); border-color: transparent; }
+    .bento-card:hover::before { background: var(--red); }
+    .bento-card.featured { border-color: var(--red); }
+    .bento-card.featured::before { background: var(--red); }
+    .featured-tag {
+      position: absolute; top: 16px; right: 16px;
+      background: var(--red); color: var(--white);
+      font-size: 10px; font-weight: 700; letter-spacing: 1px;
+      padding: 4px 10px; border-radius: 100px; text-transform: uppercase;
+    }
+    .bento-icon {
+      width: 56px; height: 56px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px; margin-bottom: 20px;
+      background: rgba(227,30,36,0.08);
+    }
+    .bento-card h3 {
+      font-family: var(--font-head); font-weight: 800; font-size: 20px;
+      color: var(--black); margin-bottom: 12px;
+    }
+    .bento-card p { font-size: 14px; color: var(--gray); line-height: 1.7; margin-bottom: 20px; }
+    .bento-features { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .bento-features li {
+      font-size: 13px; color: var(--black);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .bento-features li::before {
+      content: '✓'; display: inline-flex; align-items: center; justify-content: center;
+      width: 18px; height: 18px; border-radius: 50%;
+      background: var(--red); color: var(--white);
+      font-size: 10px; font-weight: 700; flex-shrink: 0;
+    }
+    .bento-price {
+      margin-top: 24px; padding-top: 20px; border-top: 1px dashed var(--light-gray);
+      font-family: var(--font-head); font-weight: 700;
+      color: var(--red); font-size: 15px;
+    }
+
+    /* ─── WHY US ─── */
+    .why-us { background: var(--black); }
+    .why-us .section-title { color: var(--white); }
+    .why-us .section-sub { color: rgba(255,255,255,0.5); }
+    .why-us .section-tag { color: var(--yellow); }
+    .why-us .section-tag::before { background: var(--yellow); }
+    .why-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 48px;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 32px 28px;
+      display: flex; gap: 20px;
+      transition: background 0.3s, border-color 0.3s;
+    }
+    .why-card:hover { background: rgba(227,30,36,0.08); border-color: rgba(227,30,36,0.3); }
+    .why-icon {
+      font-size: 32px; flex-shrink: 0;
+      width: 56px; height: 56px; display: flex; align-items: center; justify-content: center;
+    }
+    .why-card h4 { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: var(--white); margin-bottom: 8px; }
+    .why-card p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
+
+    /* ─── PROCESS ─── */
+    .process { background: var(--bg); }
+    .process-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+      position: relative; margin-top: 48px;
+    }
+    .process-steps::before {
+      content: ''; position: absolute;
+      top: 36px; left: 12.5%; right: 12.5%; height: 2px;
+      background: repeating-linear-gradient(90deg, var(--red) 0, var(--red) 20px, transparent 20px, transparent 36px);
+    }
+    .step {
+      text-align: center; padding: 0 16px;
+      position: relative; z-index: 1;
+    }
+    .step-num {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: var(--white); border: 3px solid var(--red);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head); font-weight: 900; font-size: 22px;
+      color: var(--red); margin: 0 auto 20px;
+      box-shadow: 0 4px 20px rgba(227,30,36,0.2);
+    }
+    .step h4 { font-family: var(--font-head); font-weight: 700; font-size: 15px; color: var(--black); margin-bottom: 8px; }
+    .step p { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+    /* ─── FLEET ─── */
+    .fleet { background: var(--black); overflow: hidden; }
+    .fleet .section-title { color: var(--white); }
+    .fleet .section-sub { color: rgba(255,255,255,0.5); }
+    .fleet .section-tag { color: var(--yellow); }
+    .fleet .section-tag::before { background: var(--yellow); }
+    .fleet-scroll {
+      display: flex; gap: 24px; overflow-x: auto; padding-bottom: 16px; margin-top: 48px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin; scrollbar-color: var(--red) rgba(255,255,255,0.1);
+    }
+    .fleet-scroll::-webkit-scrollbar { height: 4px; }
+    .fleet-scroll::-webkit-scrollbar-track { background: rgba(255,255,255,0.1); border-radius: 4px; }
+    .fleet-scroll::-webkit-scrollbar-thumb { background: var(--red); border-radius: 4px; }
+    .fleet-card {
+      min-width: 280px; background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1); border-radius: 16px;
+      padding: 28px; scroll-snap-align: start; flex-shrink: 0;
+      transition: border-color 0.3s;
+    }
+    .fleet-card:hover { border-color: var(--red); }
+    .fleet-car-img {
+      height: 120px; background: rgba(255,255,255,0.05); border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 56px; margin-bottom: 20px;
+    }
+    .fleet-card h3 { font-family: var(--font-head); font-weight: 700; font-size: 17px; color: var(--white); margin-bottom: 14px; }
+    .fleet-specs { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .fleet-specs li {
+      font-size: 13px; color: rgba(255,255,255,0.6);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .spec-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); flex-shrink: 0; }
+    .dual-badge {
+      display: inline-block; margin-top: 16px;
+      background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4);
+      color: var(--yellow); font-size: 11px; font-weight: 700; letter-spacing: 1px;
+      padding: 4px 12px; border-radius: 100px; text-transform: uppercase;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { background: var(--bg); }
+    .reviews-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px;
+    }
+    .review-card {
+      background: var(--white); border-radius: 16px;
+      padding: 28px; border: 1px solid var(--light-gray);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .review-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.1); }
+    .review-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .reviewer-avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--red); display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head); font-weight: 700; color: var(--white); font-size: 16px;
+    }
+    .reviewer-name { font-family: var(--font-head); font-weight: 700; font-size: 14px; color: var(--black); }
+    .reviewer-meta { font-size: 11px; color: var(--gray); }
+    .review-stars-row { color: var(--yellow); font-size: 16px; margin-bottom: 12px; }
+    .review-text { font-size: 14px; color: var(--gray); line-height: 1.7; font-style: italic; }
+    .google-badge {
+      display: flex; align-items: center; gap: 6px;
+      margin-top: 16px; font-size: 11px; color: var(--gray);
+    }
+    .google-g { width: 16px; height: 16px; background: #4285f4; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px; font-weight: 700; }
+
+    /* ─── ABOUT ─── */
+    .about { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-img-card {
+      background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+      border-radius: 20px; aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    }
+    .about-img-card::before {
+      content: 'OFFICE'; position: absolute;
+      font-family: var(--font-head); font-weight: 900; font-size: 80px;
+      color: rgba(0,0,0,0.06); letter-spacing: -4px;
+    }
+    .about-office-icon { font-size: 72px; position: relative; z-index: 1; }
+    .about-red-bar {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 6px;
+      background: var(--red);
+    }
+    .about-content .section-tag { margin-top: 0; }
+    .about-instructors { display: flex; gap: 16px; margin-top: 28px; }
+    .instructor-card {
+      flex: 1; background: var(--bg); border-radius: 12px; padding: 20px;
+      border: 1px solid var(--light-gray);
+    }
+    .instructor-avatar {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--black); display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head); font-weight: 700; color: var(--white); font-size: 18px;
+      margin-bottom: 12px;
+    }
+    .instructor-card h4 { font-family: var(--font-head); font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .instructor-card p { font-size: 12px; color: var(--gray); }
+
+    /* ─── LOCATION ─── */
+    .location-section { background: var(--bg); }
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; margin-top: 48px; }
+    .map-embed {
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--light-gray);
+      height: 320px;
+      background: #e0e8f0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 48px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    }
+    .location-info-card {
+      background: var(--white); border-radius: 16px;
+      padding: 32px; border: 1px solid var(--light-gray);
+    }
+    .location-info-card h3 { font-family: var(--font-head); font-weight: 800; font-size: 20px; margin-bottom: 24px; }
+    .info-row { display: flex; gap: 16px; margin-bottom: 20px; align-items: flex-start; }
+    .info-icon {
+      width: 40px; height: 40px; background: rgba(227,30,36,0.08);
+      border-radius: 10px; display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .info-label { font-size: 11px; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .info-value { font-weight: 600; font-size: 14px; color: var(--black); }
+    .areas-served { margin-top: 24px; padding-top: 20px; border-top: 1px dashed var(--light-gray); }
+    .areas-served h4 { font-family: var(--font-head); font-weight: 700; font-size: 13px; margin-bottom: 12px; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; }
+    .area-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .area-tag {
+      background: var(--bg); border: 1px solid var(--light-gray);
+      padding: 5px 12px; border-radius: 100px; font-size: 12px; font-weight: 500;
+    }
+
+    /* ─── CTA SECTION ─── */
+    .cta-section {
+      background: var(--red);
+      text-align: center; padding: 88px 5%;
+    }
+    .cta-section h2 {
+      font-family: var(--font-head); font-weight: 900;
+      font-size: clamp(28px, 4vw, 48px);
+      color: var(--white); margin-bottom: 16px; line-height: 1.15;
+    }
+    .cta-section p { font-size: 17px; color: rgba(255,255,255,0.8); margin-bottom: 40px; }
+    .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-white {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--white); color: var(--red);
+      padding: 16px 32px; border-radius: 8px;
+      font-family: var(--font-head); font-weight: 800; font-size: 16px;
+      text-decoration: none; min-height: 52px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
+    .btn-outline-white {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: transparent; color: var(--white);
+      padding: 16px 32px; border-radius: 8px;
+      font-family: var(--font-head); font-weight: 700; font-size: 16px;
+      text-decoration: none; min-height: 52px;
+      border: 2px solid rgba(255,255,255,0.5);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+    /* ─── CONTACT FORM ─── */
+    .contact { background: var(--black); }
+    .contact .section-title { color: var(--white); }
+    .contact .section-sub { color: rgba(255,255,255,0.5); }
+    .contact .section-tag { color: var(--yellow); }
+    .contact .section-tag::before { background: var(--yellow); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; margin-top: 48px; }
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+    .step-indicator {
+      display: flex; gap: 8px; margin-bottom: 32px;
+    }
+    .step-dot {
+      height: 4px; border-radius: 4px; background: rgba(255,255,255,0.2);
+      flex: 1; transition: background 0.3s;
+    }
+    .step-dot.active { background: var(--red); }
+    .step-dot.done { background: var(--yellow); }
+    .form-label {
+      font-family: var(--font-head); font-weight: 700; font-size: 18px;
+      color: var(--white); margin-bottom: 20px; display: block;
+    }
+    .form-options { display: flex; flex-direction: column; gap: 12px; }
+    .form-option {
+      background: rgba(255,255,255,0.04); border: 2px solid rgba(255,255,255,0.1);
+      border-radius: 10px; padding: 16px 20px;
+      color: var(--white); font-size: 15px; font-weight: 500;
+      cursor: pointer; transition: border-color 0.2s, background 0.2s;
+      text-align: left; display: flex; align-items: center; gap: 12px;
+    }
+    .form-option:hover, .form-option.selected {
+      border-color: var(--red); background: rgba(227,30,36,0.1);
+    }
+    .form-option .opt-icon { font-size: 20px; }
+    .form-input {
+      width: 100%; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.1);
+      border-radius: 10px; padding: 16px 20px;
+      color: var(--white); font-size: 15px; font-family: var(--font-body);
+      outline: none; transition: border-color 0.2s;
+    }
+    .form-input:focus { border-color: var(--red); }
+    .form-input::placeholder { color: rgba(255,255,255,0.3); }
+    .form-next {
+      margin-top: 24px; width: 100%;
+      background: var(--red); color: var(--white);
+      border: none; border-radius: 10px; padding: 16px;
+      font-family: var(--font-head); font-weight: 700; font-size: 16px;
+      cursor: pointer; transition: background 0.2s, transform 0.2s;
+      min-height: 52px;
+    }
+    .form-next:hover { background: var(--red-dark); transform: translateX(4px); }
+    .form-back {
+      margin-top: 12px; width: 100%; background: transparent;
+      color: rgba(255,255,255,0.4); border: none; padding: 12px;
+      font-size: 14px; cursor: pointer; font-family: var(--font-body);
+    }
+    .form-back:hover { color: var(--white); }
+    .contact-side { }
+    .contact-side h3 { font-family: var(--font-head); font-weight: 800; font-size: 22px; color: var(--white); margin-bottom: 24px; }
+    .contact-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; padding: 20px; margin-bottom: 16px;
+      display: flex; align-items: center; gap: 16px;
+      text-decoration: none; transition: border-color 0.2s, background 0.2s;
+    }
+    .contact-card:hover { border-color: var(--red); background: rgba(227,30,36,0.08); }
+    .contact-card-icon { font-size: 24px; }
+    .contact-card-label { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .contact-card-value { font-weight: 600; font-size: 15px; color: var(--white); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #0f0f10; padding: 40px 5%;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+    }
+    .footer-logo { display: flex; align-items: center; gap: 10px; }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.3); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { text-decoration: none; font-size: 13px; color: rgba(255,255,255,0.4); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--red); }
+
+    /* ─── STICKY BUTTONS ─── */
+    .sticky-wa {
+      position: fixed; bottom: 24px; right: 24px; z-index: 900;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: #25D366; color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+      animation: pulse-wa 2s ease-in-out infinite;
+    }
+    @keyframes pulse-wa {
+      0%,100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 0 0 12px rgba(37,211,102,0); }
+    }
+    .sticky-call {
+      position: fixed; bottom: 92px; right: 24px; z-index: 900;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: var(--red); color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(227,30,36,0.4);
+      transition: transform 0.2s;
+    }
+    .sticky-call:hover { transform: scale(1.1); }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .counter { font-variant-numeric: tabular-nums; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+      .hero-ctas { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-right { order: -1; }
+      .bento-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+      .process-steps::before { display: none; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .location-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      section { padding: 64px 5%; }
+      .trust-divider { display: none; }
+      .trust-bar-inner { gap: 12px; }
+      .process-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">B</div>
+    <div>
+      <div class="nav-logo-text">Bharatis</div>
+      <div class="nav-logo-sub">Motor Driving School</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Programs</a></li>
+    <li><a href="#fleet">Fleet</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#contact" class="nav-cta">Book Trial 🚗</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Training Programs</a>
+  <a href="#fleet" onclick="closeMobile()">Our Fleet</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#about" onclick="closeMobile()">About Us</a>
+  <a href="#location" onclick="closeMobile()">Location</a>
+  <a href="#contact" class="mobile-cta-btn" onclick="closeMobile()">📞 Book a Free Trial Session</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">Pune's #1 Rated Driving School</div>
+      <h1>Master Pune's Roads<br>with <span>Confidence.</span></h1>
+      <p class="hero-sub">
+        5-Star Rated Training. Specialized Ghat &amp; Hill Sessions.
+        100% RTO License Support. Modern Maruti Suzuki Fleet with Dual Controls.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">Book Free Trial →</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%27m%20interested%20in%20driving%20classes%20at%20Kolhewadi." class="btn-secondary" target="_blank">💬 WhatsApp Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num"><span class="counter" data-target="250">0</span>+</span>
+          <span class="stat-label">5-Star Reviews</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num"><span class="counter" data-target="1000">0</span>+</span>
+          <span class="stat-label">Licensed Drivers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num"><span class="counter" data-target="8">0</span>+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-image-card">
+        <div class="hero-image-placeholder">
+          <div class="hero-car-icon">🚗</div>
+          <div class="hero-image-label">Replace with Fleet Photo</div>
+        </div>
+        <div class="hero-review-badge">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <div class="review-text" style="font-size:12px; font-weight:600; color:#1A1A1B;">5.0 on Google</div>
+            <div class="review-count">250+ Reviews</div>
+          </div>
+        </div>
+        <div class="hero-l-badge">L</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-road-stripe"></div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <span class="trust-icon">⭐</span>
+      <div>
+        <div class="trust-text">5.0 Google Rating</div>
+        <div class="trust-sub">250+ Verified Reviews</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <span class="trust-icon">🏔️</span>
+      <div>
+        <div class="trust-text">Ghat Specialist</div>
+        <div class="trust-sub">Hill Driving Experts</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <span class="trust-icon">🚗</span>
+      <div>
+        <div class="trust-text">Dual-Control Cars</div>
+        <div class="trust-sub">Maruti Suzuki Fleet</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <span class="trust-icon">📋</span>
+      <div>
+        <div class="trust-text">RTO License Support</div>
+        <div class="trust-sub">100% Documentation Help</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <span class="trust-icon">📍</span>
+      <div>
+        <div class="trust-text">Kolhewadi, Dhayari</div>
+        <div class="trust-sub">Serving Pune Since 2016</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services reveal" id="services">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Our Programs</div>
+      <h2 class="section-title">Training Designed for<br>Every Type of Learner</h2>
+      <p class="section-sub">Whether you're a complete beginner or someone conquering Pune's famous ghat roads — we have the right program for you.</p>
+    </div>
+    <div class="bento-grid">
+      <!-- Basic -->
+      <div class="bento-card reveal">
+        <div class="bento-icon">🚗</div>
+        <h3>Basic Car Training</h3>
+        <p>Perfect for first-time learners. Start from zero and build total confidence on Pune's city roads in our modern, dual-control Maruti Suzuki cars.</p>
+        <ul class="bento-features">
+          <li>Starting, stopping &amp; parking</li>
+          <li>City traffic navigation</li>
+          <li>Lane discipline &amp; signals</li>
+          <li>Reverse &amp; parallel parking</li>
+          <li>Learner's license guidance</li>
+        </ul>
+        <div class="bento-price">₹ Contact for Pricing →</div>
+      </div>
+      <!-- Ghat -->
+      <div class="bento-card featured reveal">
+        <div class="featured-tag">⭐ Most Popular</div>
+        <div class="bento-icon">🏔️</div>
+        <h3>Ghat / Hill Specialist</h3>
+        <p>Pune's unique USP. Master the feared Katraj, Sinhagad, and Tamhini ghats. Our expert instructors transform anxiety into absolute confidence on steep climbs.</p>
+        <ul class="bento-features">
+          <li>Hill starts &amp; crawl control</li>
+          <li>Engine braking mastery</li>
+          <li>Hairpin bend techniques</li>
+          <li>Night ghat driving</li>
+          <li>Emergency brake scenarios</li>
+        </ul>
+        <div class="bento-price">₹ Contact for Pricing →</div>
+      </div>
+      <!-- License -->
+      <div class="bento-card reveal">
+        <div class="bento-icon">📋</div>
+        <h3>License Pro Package</h3>
+        <p>End-to-end RTO support so you never have to deal with the bureaucracy alone. From documentation to test prep — we handle it all.</p>
+        <ul class="bento-features">
+          <li>Learner's license application</li>
+          <li>Document checklist &amp; prep</li>
+          <li>RTO road test training</li>
+          <li>Mock test sessions</li>
+          <li>Permanent license support</li>
+        </ul>
+        <div class="bento-price">₹ Contact for Pricing →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="road-divider"></div>
+
+<!-- WHY US -->
+<section class="why-us reveal" id="why">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Why Bharatis?</div>
+      <h2 class="section-title">Not Just a Driving School.<br>A Confidence Builder.</h2>
+      <p class="section-sub">We've trained 1,000+ drivers in Dhayari and Kolhewadi. Here's what makes us genuinely different.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🛡️</div>
+        <div>
+          <h4>Dual-Control Safety</h4>
+          <p>Every car has instructor-side brake and clutch pedals. You learn with confidence knowing there's always a safety net.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <div>
+          <h4>Personalized Attention</h4>
+          <p>Small batch sizes mean Dinesh Sir and Omkar Sir actually know your weaknesses and coach you through them personally.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏔️</div>
+        <div>
+          <h4>Only School with Ghat Sessions</h4>
+          <p>Ghat driving is a genuine Pune survival skill. We're the only driving school in Dhayari that offers dedicated hill training routes.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📋</div>
+        <div>
+          <h4>Zero RTO Hassle</h4>
+          <p>The license process is confusing. We've done it 1,000+ times. We handle paperwork, appointments, and test prep so you don't have to.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⭐</div>
+        <div>
+          <h4>5.0 Google Rating</h4>
+          <p>250+ students reviewed us 5 stars. Not because we asked them to — because we genuinely deliver results and great experiences.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📍</div>
+        <div>
+          <h4>Hyperlocal Routes</h4>
+          <p>We train on the exact roads you'll drive daily — Dhayari Phata, Sinhagad Road, Katraj — not on empty grounds far from home.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="road-divider"></div>
+
+<!-- PROCESS -->
+<section class="process reveal" id="process">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center; margin: 0 auto 56px;">
+      <div class="section-tag" style="justify-content:center;">How It Works</div>
+      <h2 class="section-title">From Inquiry to<br>Licensed Driver in 4 Steps</h2>
+    </div>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Book a Free Trial</h4>
+        <p>Call, WhatsApp or fill the form. We'll schedule your first session within 24 hours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Choose Your Program</h4>
+        <p>Our instructor assesses your level and recommends the right package for your goals.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Learn &amp; Practice</h4>
+        <p>Train on real Pune roads at your pace. Ghat sessions available as add-ons anytime.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Get Licensed! 🎉</h4>
+        <p>We prep you for the RTO test, handle documents, and celebrate when you pass.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="fleet reveal" id="fleet">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Our Fleet</div>
+      <h2 class="section-title">Modern, Safe &amp; Fully<br>Air-Conditioned Cars</h2>
+      <p class="section-sub">All vehicles feature dual-control systems and are maintained to the highest safety standards. Replace icons below with your actual car photos.</p>
+    </div>
+  </div>
+  <div style="padding: 0 5%;">
+    <div class="fleet-scroll">
+      <div class="fleet-card">
+        <div class="fleet-car-img">🚙</div>
+        <h3>Maruti Suzuki Swift</h3>
+        <ul class="fleet-specs">
+          <li><span class="spec-dot"></span>Manual Transmission</li>
+          <li><span class="spec-dot"></span>Air Conditioned</li>
+          <li><span class="spec-dot"></span>Power Steering</li>
+          <li><span class="spec-dot"></span>5-Star Safety Rating</li>
+        </ul>
+        <span class="dual-badge">⚙️ Dual Control Safety</span>
+      </div>
+      <div class="fleet-card">
+        <div class="fleet-car-img">🚗</div>
+        <h3>Maruti Suzuki WagonR</h3>
+        <ul class="fleet-specs">
+          <li><span class="spec-dot"></span>Manual Transmission</li>
+          <li><span class="spec-dot"></span>Air Conditioned</li>
+          <li><span class="spec-dot"></span>Spacious Cabin</li>
+          <li><span class="spec-dot"></span>Ideal for Beginners</li>
+        </ul>
+        <span class="dual-badge">⚙️ Dual Control Safety</span>
+      </div>
+      <div class="fleet-card">
+        <div class="fleet-car-img">🏎️</div>
+        <h3>Maruti Vitara Brezza</h3>
+        <ul class="fleet-specs">
+          <li><span class="spec-dot"></span>Automatic Option</li>
+          <li><span class="spec-dot"></span>Air Conditioned</li>
+          <li><span class="spec-dot"></span>SUV – Ghat Ready</li>
+          <li><span class="spec-dot"></span>High Ground Clearance</li>
+        </ul>
+        <span class="dual-badge">⚙️ Dual Control Safety</span>
+      </div>
+      <div class="fleet-card">
+        <div class="fleet-car-img">🚘</div>
+        <h3>Maruti Suzuki Dzire</h3>
+        <ul class="fleet-specs">
+          <li><span class="spec-dot"></span>Manual Transmission</li>
+          <li><span class="spec-dot"></span>Air Conditioned</li>
+          <li><span class="spec-dot"></span>Sedan – Highway Ready</li>
+          <li><span class="spec-dot"></span>Smooth Clutch</li>
+        </ul>
+        <span class="dual-badge">⚙️ Dual Control Safety</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials reveal" id="testimonials">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Student Reviews</div>
+      <h2 class="section-title">1,000+ Confident Drivers.<br>250+ Five-Star Reviews.</h2>
+      <p class="section-sub">Don't take our word for it. Here's what our students say about learning with Dinesh Sir and Omkar Sir.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">P</div>
+          <div>
+            <div class="reviewer-name">Priya Sharma</div>
+            <div class="reviewer-meta">Student – Basic + Ghat Package</div>
+          </div>
+        </div>
+        <div class="review-stars-row">★★★★★</div>
+        <p class="review-text">"I was terrified of Pune traffic. Dinesh Sir was incredibly patient — never made me feel rushed. After the Ghat sessions, I drove to Sinhagad on my own. Highly recommend to anyone nervous about driving!"</p>
+        <div class="google-badge"><div class="google-g">G</div> Posted on Google</div>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#1A1A1B;">R</div>
+          <div>
+            <div class="reviewer-name">Rohit Kulkarni</div>
+            <div class="reviewer-meta">Student – License Pro Package</div>
+          </div>
+        </div>
+        <div class="review-stars-row">★★★★★</div>
+        <p class="review-text">"The RTO process was something I was dreading. Bharatis handled everything — documents, appointment, even coached me for the road test. Got my license in one shot. Omkar Sir is fantastic!"</p>
+        <div class="google-badge"><div class="google-g">G</div> Posted on Google</div>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#FFD700; color:#1A1A1B;">A</div>
+          <div>
+            <div class="reviewer-name">Ankita Deshpande</div>
+            <div class="reviewer-meta">Working Professional, Dhayari</div>
+          </div>
+        </div>
+        <div class="review-stars-row">★★★★★</div>
+        <p class="review-text">"Best decision I made! The dual-control cars made me feel safe from day one. Flexible timing worked perfectly with my office schedule. I'm now driving to work daily. Thank you Bharatis!"</p>
+        <div class="google-badge"><div class="google-g">G</div> Posted on Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="road-divider"></div>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-card">
+        <div class="about-office-icon">🏢</div>
+        <div class="about-red-bar"></div>
+      </div>
+      <div class="about-content">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Established, Local &amp;<br>Deeply Trusted.</h2>
+        <p class="section-sub">Bharatis Motor Driving School has been the go-to training center in Kolhewadi and Dhayari for over 8 years. We're not a franchise — we're a local school that cares deeply about every student who walks through our door.</p>
+        <div class="about-instructors">
+          <div class="instructor-card">
+            <div class="instructor-avatar">D</div>
+            <h4>Dinesh Sir</h4>
+            <p>Lead Instructor · 10+ Years Experience</p>
+          </div>
+          <div class="instructor-card">
+            <div class="instructor-avatar" style="background: var(--red);">O</div>
+            <h4>Omkar Sir</h4>
+            <p>Ghat Specialist · RTO Expert</p>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary" style="margin-top: 28px; display: inline-flex;">Meet Our Team →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location-section reveal" id="location">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-title">Located in the Heart of<br>Kolhewadi, Dhayari</h2>
+    </div>
+    <div class="location-grid">
+      <div class="map-embed">
+        🗺️
+        <!-- Replace this div content with actual Google Maps embed iframe:
+        <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        -->
+      </div>
+      <div class="location-info-card">
+        <h3>📍 Bharatis Motor Driving School</h3>
+        <div class="info-row">
+          <div class="info-icon">📌</div>
+          <div>
+            <div class="info-label">Address</div>
+            <div class="info-value">Kolhewadi, Dhayari, Pune – 411041</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📞</div>
+          <div>
+            <div class="info-label">Phone</div>
+            <div class="info-value"><a href="tel:+91XXXXXXXXXX" style="color: var(--red); text-decoration:none;">+91-XXXX-XXXXXX</a></div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">🕐</div>
+          <div>
+            <div class="info-label">Working Hours</div>
+            <div class="info-value">Mon–Sat: 7:00 AM – 7:00 PM<br>Sunday: 8:00 AM – 1:00 PM</div>
+          </div>
+        </div>
+        <div class="areas-served">
+          <h4>Areas We Serve</h4>
+          <div class="area-tags">
+            <span class="area-tag">Dhayari</span>
+            <span class="area-tag">Kolhewadi</span>
+            <span class="area-tag">Sinhagad Road</span>
+            <span class="area-tag">Ambegaon</span>
+            <span class="area-tag">Katraj</span>
+            <span class="area-tag">Warje</span>
+            <span class="area-tag">Narhe</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section reveal">
+  <h2>Ready to Stop Fearing<br>the Road?</h2>
+  <p>Join 1,000+ confident drivers from Pune. Book your free trial session today — no commitment required.</p>
+  <div class="cta-btns">
+    <a href="tel:+91XXXXXXXXXX" class="btn-white">📞 Call Now</a>
+    <a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%27m%20interested%20in%20driving%20classes%20at%20Kolhewadi." class="btn-outline-white" target="_blank">💬 WhatsApp Us</a>
+    <a href="#contact" class="btn-outline-white">✍️ Fill Enquiry Form</a>
+  </div>
+</section>
+
+<!-- CONTACT FORM (3-Step Quiz) -->
+<section class="contact reveal" id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Get Started</div>
+      <h2 class="section-title">Book Your Free<br>Trial Session</h2>
+      <p class="section-sub" style="color: rgba(255,255,255,0.5);">Takes 30 seconds. No spam, ever.</p>
+    </div>
+    <div class="contact-grid">
+      <!-- 3-STEP FORM -->
+      <div>
+        <div class="step-indicator">
+          <div class="step-dot active" id="dot1"></div>
+          <div class="step-dot" id="dot2"></div>
+          <div class="step-dot" id="dot3"></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="form-step active" id="step1">
+          <label class="form-label">Do you already have a Learner's License?</label>
+          <div class="form-options">
+            <button class="form-option" onclick="selectOption(this, 'step1')"><span class="opt-icon">✅</span> Yes, I have a Learner's License</button>
+            <button class="form-option" onclick="selectOption(this, 'step1')"><span class="opt-icon">❌</span> No, I need help getting one</button>
+            <button class="form-option" onclick="selectOption(this, 'step1')"><span class="opt-icon">🤔</span> I'm not sure</button>
+          </div>
+          <button class="form-next" onclick="goStep(2)">Next Step →</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="form-step" id="step2">
+          <label class="form-label">Which area do you live in?</label>
+          <div class="form-options">
+            <button class="form-option" onclick="selectOption(this, 'step2')"><span class="opt-icon">📍</span> Dhayari / Kolhewadi</button>
+            <button class="form-option" onclick="selectOption(this, 'step2')"><span class="opt-icon">📍</span> Sinhagad Road / Warje</button>
+            <button class="form-option" onclick="selectOption(this, 'step2')"><span class="opt-icon">📍</span> Katraj / Ambegaon</button>
+            <button class="form-option" onclick="selectOption(this, 'step2')"><span class="opt-icon">📍</span> Other area in Pune</button>
+          </div>
+          <button class="form-next" onclick="goStep(3)">Next Step →</button>
+          <button class="form-back" onclick="goStep(1)">← Back</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="form-step" id="step3">
+          <label class="form-label">Almost done! How should we contact you?</label>
+          <input type="text" class="form-input" placeholder="Your full name" style="margin-bottom: 12px;" />
+          <input type="tel" class="form-input" placeholder="WhatsApp / Mobile number" style="margin-bottom: 12px;" />
+          <select class="form-input" style="cursor:pointer; margin-bottom: 12px;">
+            <option value="" style="background:#1A1A1B;">Interested in which program?</option>
+            <option style="background:#1A1A1B;">Basic Car Training</option>
+            <option style="background:#1A1A1B;">Ghat / Hill Driving</option>
+            <option style="background:#1A1A1B;">License Pro Package</option>
+            <option style="background:#1A1A1B;">Full Package (All 3)</option>
+          </select>
+          <button class="form-next" onclick="submitForm()" style="background: var(--yellow); color: var(--black);">🚗 Book My Free Trial!</button>
+          <button class="form-back" onclick="goStep(2)">← Back</button>
+          <p style="font-size:12px; color:rgba(255,255,255,0.3); margin-top:12px; text-align:center;">
+            ⚠️ Note: Connect a form handler (Formspree/EmailJS) to receive submissions via email.
+          </p>
+        </div>
+
+        <!-- Success -->
+        <div class="form-step" id="stepDone" style="text-align:center; padding: 40px 0;">
+          <div style="font-size:64px; margin-bottom:16px;">🎉</div>
+          <h3 style="font-family: var(--font-head); font-weight:800; font-size:22px; color:var(--white); margin-bottom:12px;">We'll Call You Within 2 Hours!</h3>
+          <p style="color:rgba(255,255,255,0.5); font-size:14px; line-height:1.7;">In the meantime, WhatsApp us to get our fee structure and batch schedule instantly.</p>
+          <a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%20just%20filled%20the%20enquiry%20form%20on%20your%20website!" class="btn-primary" style="margin-top:24px;" target="_blank">💬 WhatsApp Now</a>
+        </div>
+      </div>
+
+      <!-- CONTACT SIDE -->
+      <div class="contact-side">
+        <h3>Or Reach Us Directly</h3>
+        <a href="tel:+91XXXXXXXXXX" class="contact-card">
+          <div class="contact-card-icon">📞</div>
+          <div>
+            <div class="contact-card-label">Call Us</div>
+            <div class="contact-card-value">+91-XXXX-XXXXXX</div>
+          </div>
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%27m%20interested%20in%20driving%20classes%20at%20Kolhewadi." class="contact-card" target="_blank">
+          <div class="contact-card-icon">💬</div>
+          <div>
+            <div class="contact-card-label">WhatsApp</div>
+            <div class="contact-card-value">Message us instantly</div>
+          </div>
+        </a>
+        <a href="https://maps.google.com" class="contact-card" target="_blank">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <div class="contact-card-label">Office</div>
+            <div class="contact-card-value">Kolhewadi, Dhayari, Pune</div>
+          </div>
+        </a>
+        <div style="margin-top:32px; background:rgba(255,215,0,0.08); border:1px solid rgba(255,215,0,0.2); border-radius:12px; padding:20px;">
+          <div style="font-size:20px; margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+          <p style="font-size:14px; color:rgba(255,255,255,0.7); line-height:1.7; font-style:italic;">"Joined nervously, left confidently. Bharatis is the best decision I made in Pune."</p>
+          <p style="font-size:12px; color:rgba(255,215,0,0.7); margin-top:8px; font-weight:600;">— Verified Google Review</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <div class="nav-logo-icon" style="width:32px; height:32px; font-size:14px;">B</div>
+      <div>
+        <div style="font-family:var(--font-head); font-weight:700; font-size:14px; color:var(--white);">Bharatis Motor Driving School</div>
+        <div style="font-size:11px; color:rgba(255,255,255,0.3);">Kolhewadi, Dhayari, Pune</div>
+      </div>
+    </div>
+    <div class="footer-copy">© 2024 Bharatis Motor Driving School. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#services">Programs</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY BUTTONS -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%27m%20interested%20in%20driving%20classes%20at%20Kolhewadi." class="sticky-wa" target="_blank" title="WhatsApp Us">💬</a>
+<a href="tel:+91XXXXXXXXXX" class="sticky-call" title="Call Now">📞</a>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Hamburger
+  const ham = document.getElementById('hamburger');
+  const mMenu = document.getElementById('mobileMenu');
+  ham.addEventListener('click', () => {
+    ham.classList.toggle('open');
+    mMenu.classList.toggle('open');
+  });
+  function closeMobile() {
+    ham.classList.remove('open');
+    mMenu.classList.remove('open');
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Counter animation
+  function animateCounter(el, target, duration) {
+    let start = 0; const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= target) { el.textContent = target; clearInterval(timer); return; }
+      el.textContent = Math.floor(start);
+    }, 16);
+  }
+  const counterObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const counters = e.target.querySelectorAll('.counter');
+        counters.forEach(c => animateCounter(c, parseInt(c.dataset.target), 1500));
+        counterObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  counterObserver.observe(document.querySelector('.hero-stats'));
+
+  // 3-step form
+  let currentStep = 1;
+  function goStep(n) {
+    document.getElementById('step' + currentStep).classList.remove('active');
+    document.getElementById('dot' + currentStep)?.classList.remove('active');
+    if (currentStep < n) document.getElementById('dot' + currentStep)?.classList.add('done');
+    currentStep = n;
+    const stepEl = document.getElementById('step' + n) || document.getElementById('stepDone');
+    if (n === 4) {
+      document.getElementById('stepDone').classList.add('active');
+    } else {
+      stepEl.classList.add('active');
+      const dot = document.getElementById('dot' + n);
+      if (dot) dot.classList.add('active');
+    }
+  }
+
+  function selectOption(el, stepId) {
+    document.querySelectorAll('#' + stepId + ' .form-option').forEach(o => o.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+
+  function submitForm() {
+    // In production: connect to Formspree/EmailJS/Netlify Forms
+    goStep(4);
+  }
+</script>
+
+</body>
+</html>
